@@ -5,6 +5,7 @@
 window.LAB = window.LAB || {};
 
 LAB.gallery = [
+    { year: 2026, when: "2026.12.11", cap: "SeungTaek Park presenting at the 2026 Infection and Immunity Research Festival", file: "2026-10.jpg" },
     { year: 2026, when: "2026.11.12–14", cap: "Bang Lab at the KAI International Meeting 2026", file: "2026-07.jpg" },
     { year: 2026, when: "2026.11.11", cap: "Dr. Lora Hooper visits the Bang Lab", file: "2026-05.jpg" },
     { year: 2026, when: "2026.6.5", cap: "Yu-Kyung Kim with her Excellent Poster Award at IHMC 2026", file: "2026-09.jpg" },
