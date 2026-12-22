@@ -7,7 +7,6 @@ window.LAB = window.LAB || {};
 LAB.gallery = [
     { year: 2026, when: "2026.11.12–14", cap: "Bang Lab at the KAI International Meeting 2026", file: "2026-07.jpg" },
     { year: 2026, when: "2026.11.11", cap: "Dr. Lora Hooper visits the Bang Lab", file: "2026-05.jpg" },
-    { year: 2026, when: "2026.11.11", cap: "A walk with Dr. Lora Hooper during her visit", file: "2026-06.jpg" },
     { year: 2026, when: "2026.6.3–5", cap: "Bang Lab at IHMC 2026", file: "2026-01.jpg" },
     { year: 2026, when: "2026.6.3–5", cap: "Sharing our science at IHMC 2026", file: "2026-02.jpg" },
     { year: 2026, when: "2026.4.15–19", cap: "AAI 2026, Boston", file: "2026-03.jpg" },
