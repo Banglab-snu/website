@@ -4,7 +4,7 @@
 window.LAB = window.LAB || {};
 
 LAB.news = [
-    { date: "2026-12-20", text: "Dr. Trinh Nguyen was named a finalist for the Healthcare Award at the Vietnam International Awards 2026." },
+    { date: "2026-12-20", text: "Dr. Trinh Nguyen was selected as a finalist in two categories, the Healthcare Award and the Global Innovation Impact Award, at the Vietnam International Awards 2026." },
     { date: "2026-09-01", text: "Haewon Bae joined the lab as an MS/PhD student." },
     { date: "2026-09-01", text: "Dr. Trinh Nguyen started her Sejong Science Fellowship from the National Research Foundation of Korea (NRF), 2026–2031." },
     { date: "2026-08-31", text: "SeungTaek Park and Eunsoo Lee were each awarded a National Research Foundation of Korea (NRF) research fellowship for graduate students." },
