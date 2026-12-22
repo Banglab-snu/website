@@ -22,5 +22,5 @@ LAB.alumni = [
     { name: "Duhyun Ko, Ph.D.", role: "Postdoctoral fellow", years: "2022–2023", now: "Harvard T.H. Chan School of Public Health" },
     { name: "Sebum Lee, M.S.", role: "M.S. student", years: "2023–2026", now: "" },
     { name: "Jeremy Kwon", role: "Fulbright visiting scholar", years: "2024–2025", now: "" },
-    { name: "Mingyu Cho", role: "Undergraduate researcher (SNU College of Medicine)", years: "2024–2025", now: "" }
+    { name: "Mingyu Cho", role: "Undergraduate researcher", years: "2024–2025", now: "M.D. student, Seoul National University College of Medicine" }
   ];
