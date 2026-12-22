@@ -10,7 +10,7 @@ LAB.gallery = [
     { year: 2026, when: "2026.11.11", cap: "A walk with Dr. Lora Hooper during her visit", file: "2026-06.jpg" },
     { year: 2026, when: "2026.6.3–5", cap: "Bang Lab at IHMC 2026", file: "2026-01.jpg" },
     { year: 2026, when: "2026.6.3–5", cap: "Sharing our science at IHMC 2026", file: "2026-02.jpg" },
-    { year: 2026, when: "2026", cap: "AAI 2026, Boston", file: "2026-03.jpg" },
+    { year: 2026, when: "2026.4.15–19", cap: "AAI 2026, Boston", file: "2026-03.jpg" },
     { year: 2026, when: "2026.2.26", cap: "Sebum Lee's Master's graduation", file: "2026-04.jpg" },
     { year: 2025, when: "2025", cap: "Year-end party", file: "2025-01.jpg" },
     { year: 2025, when: "2025.10.31", cap: "KAI International Meeting", file: "2025-02.jpg" },
